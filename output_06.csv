@@ -1,0 +1,11 @@
+booking_id,hotel_id,adr,lead_time,customer_type,market_segment,country
+1,2,0.0,342,Transient,Direct,PRT
+2,2,0.0,737,Transient,Direct,PRT
+3,2,75.0,7,Transient,Direct,GBR
+4,2,75.0,13,Transient,Corporate,GBR
+5,2,98.0,14,Transient,Online TA,GBR
+6,2,98.0,14,Transient,Online TA,GBR
+7,2,107.0,0,Transient,Direct,PRT
+8,2,103.0,9,Transient,Direct,PRT
+9,2,82.0,85,Transient,Online TA,PRT
+10,2,105.5,75,Transient,Offline TA/TO,PRT
