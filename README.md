@@ -2,17 +2,17 @@ Individual-Assignment-
 my DAM project
 Hotel Booking and Revenue Analysis
 
-##About the Dataset
+About the Dataset
 
 The Hotel Booking Demand dataset contains 119,390 records and 32 columns covering city and resort hotel bookings. It includes information about booking patterns, customer categories, stay length, room rates and cancellations.
 
-**Dataset Source :* *[Kaggle– Hotel Booking Demand](https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand)
+Dataset Source :[Kaggle– Hotel Booking Demand](https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand)
 
-##Project Overview
+Project Overview
 
 The objective of this project is to comprehend the aspects associated with hotel room pricing, specifically the Average Daily Rate (ADR).
 
-##Analysis Performed
+Analysis Performed
 
 -Data cleaning and preprocessing.
 -Descriptive statistics and exploratory data analysis (EDA).
