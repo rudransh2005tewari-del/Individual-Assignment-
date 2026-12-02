@@ -1,6 +1,6 @@
-#Individual-Assignment-
+Individual-Assignment-
 my DAM project
-#Hotel Booking and Revenue Analysis
+Hotel Booking and Revenue Analysis
 
 ##About the Dataset
 
