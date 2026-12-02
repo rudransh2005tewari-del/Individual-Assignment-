@@ -23,6 +23,6 @@ Analysis Performed
 -15 SQL queries covering filtering, aggregations and joins.
 -Integration of SQL with Python.
 
-##Tools Used
+Tools Used
 
 Python, Pandas, NumPy, Matplotlib, Seaborn, Statsmodels, SQLite and Google Colab.
